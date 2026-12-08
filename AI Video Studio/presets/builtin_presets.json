@@ -1,0 +1,246 @@
+[
+  {
+    "id": "sub_hormozi_viral",
+    "name": "Hormozi Pop (TikTok/Reels)",
+    "category": "subtitle_style",
+    "description": "Uppercase bold captions with spring pop animation and green/yellow power-word highlight.",
+    "editable_params": {
+      "preset": "hormozi_pop",
+      "font_size": 76,
+      "primary_color": "#FFFFFF",
+      "highlight_color": "#FACC15",
+      "emphasis_color": "#22C55E",
+      "margin_v": 340,
+      "max_words_per_line": 3,
+      "uppercase": true,
+      "bounce_animation": true,
+      "keyword_emphasis": true
+    },
+    "builtin": true
+  },
+  {
+    "id": "sub_gaming_neon",
+    "name": "Gaming Neon Kinetic",
+    "category": "subtitle_style",
+    "description": "Electric cyan & orange bold captions tailored for FPS and gameplay shorts.",
+    "editable_params": {
+      "preset": "gaming_neon",
+      "font_size": 72,
+      "primary_color": "#F8FAFC",
+      "highlight_color": "#38BDF8",
+      "emphasis_color": "#F97316",
+      "margin_v": 340,
+      "max_words_per_line": 3,
+      "uppercase": true,
+      "bounce_animation": true
+    },
+    "builtin": true
+  },
+  {
+    "id": "sub_iman_clean",
+    "name": "Minimal Creator Clean",
+    "category": "subtitle_style",
+    "description": "Clean soft-shadow subtitles with smooth fade-in/out for storytelling and documentaries.",
+    "editable_params": {
+      "preset": "iman_clean",
+      "font_size": 52,
+      "primary_color": "#F8FAFC",
+      "highlight_color": "#E2E8F0",
+      "emphasis_color": "#A5B4FC",
+      "margin_v": 240,
+      "max_words_per_line": 5,
+      "uppercase": false,
+      "bounce_animation": false
+    },
+    "builtin": true
+  },
+  {
+    "id": "mg_perfect_timing",
+    "name": "PERFECT TIMING Impact Slam",
+    "category": "motion_graphic",
+    "description": "Spring slam impact title with radial shockwave, spark burst, camera shake, flash & boom SFX.",
+    "editable_params": {
+      "graphic_type": "impact_title",
+      "title": "PERFECT TIMING",
+      "subtitle": "¡JUGADA MAESTRA!",
+      "primary_color": "#FFFFFF",
+      "accent_color": "#FACC15",
+      "bg_color": "#0B1020",
+      "font_size": 82,
+      "duration": 2.4,
+      "position": "center",
+      "particles": true,
+      "intensity": 0.9,
+      "sfx": "impact_boom",
+      "camera_shake": true,
+      "impact_flash": true
+    },
+    "builtin": true
+  },
+  {
+    "id": "mg_esports_killfeed",
+    "name": "Esports Kill Notification",
+    "category": "motion_graphic",
+    "description": "Sliding FPS kill notification with weapon badge and hitmarker SFX.",
+    "editable_params": {
+      "graphic_type": "kill_notification",
+      "title": "DEATH CHARGE · ELIMINACIÓN",
+      "subtitle": "CHARGER · INSTA-KILL",
+      "accent_color": "#F97316",
+      "duration": 2.8,
+      "position": "top_right",
+      "sfx": "hitmarker",
+      "params": {
+        "badge": "KO",
+        "weapon": "CHARGER · PUENTE"
+      }
+    },
+    "builtin": true
+  },
+  {
+    "id": "mg_victory_crest",
+    "name": "Victory Crest Banner",
+    "category": "motion_graphic",
+    "description": "Glowing gold victory banner with rising embers and victory chime.",
+    "editable_params": {
+      "graphic_type": "victory_banner",
+      "title": "¡VICTORIA!",
+      "subtitle": "TEAM WIPE · MODO VERSUS",
+      "accent_color": "#FACC15",
+      "duration": 3.2,
+      "position": "top",
+      "particles": true,
+      "sfx": "victory_chime"
+    },
+    "builtin": true
+  },
+  {
+    "id": "mg_stats_ranking",
+    "name": "Animated Stats Ranking Card",
+    "category": "informational",
+    "description": "Spring-animated bar chart for reviews, comparisons, and YouTube explainers.",
+    "editable_params": {
+      "graphic_type": "stat_bar_chart",
+      "title": "RESUMEN DE PARTIDA",
+      "accent_color": "#38BDF8",
+      "duration": 4.0,
+      "position": "center",
+      "params": {
+        "unit": "%",
+        "items": [
+          {
+            "label": "Precisión",
+            "value": 92
+          },
+          {
+            "label": "Impacto",
+            "value": 98
+          },
+          {
+            "label": "Trabajo en equipo",
+            "value": 95
+          }
+        ]
+      }
+    },
+    "builtin": true
+  },
+  {
+    "id": "intro_cinematic_studio",
+    "name": "Cinematic Multi-Layer Intro",
+    "category": "intro_outro",
+    "description": "Animated full-screen studio intro with bokeh particles and expanding luminous bar.",
+    "editable_params": {
+      "graphic_type": "cinematic_intro",
+      "title": "AI VIDEO STUDIO",
+      "subtitle": "Edición Profesional Autónoma",
+      "accent_color": "#6366F1",
+      "bg_color": "#090D16",
+      "duration": 3.0,
+      "sfx": "whoosh"
+    },
+    "builtin": true
+  },
+  {
+    "id": "outro_subscribe_cta",
+    "name": "Cinematic Subscribe CTA Outro",
+    "category": "intro_outro",
+    "description": "Animated outro with pulsing CTA button and rising particles.",
+    "editable_params": {
+      "graphic_type": "cinematic_outro",
+      "title": "¡Gracias por ver!",
+      "subtitle": "SUSCRÍBETE Y ACTIVA LA CAMPANITA",
+      "accent_color": "#FACC15",
+      "bg_color": "#090D16",
+      "duration": 3.2,
+      "sfx": "victory_chime"
+    },
+    "builtin": true
+  },
+  {
+    "id": "color_gaming_vivid",
+    "name": "Gaming Vivid HDR",
+    "category": "color_grade",
+    "description": "Punchy clarity and saturation boost ideal for dark maps and competitive gameplay.",
+    "editable_params": {
+      "preset": "gaming_hdr",
+      "contrast": 1.08,
+      "saturation": 1.15,
+      "brightness": 0.02
+    },
+    "builtin": true
+  },
+  {
+    "id": "color_blockbuster_teal_orange",
+    "name": "Blockbuster Teal & Orange",
+    "category": "color_grade",
+    "description": "Warm cinematic highlights with cool atmospheric shadows.",
+    "editable_params": {
+      "preset": "cinematic_teal_orange",
+      "contrast": 1.04,
+      "saturation": 1.05
+    },
+    "builtin": true
+  },
+  {
+    "id": "trans_fast_gaming",
+    "name": "Fast Gaming Whip Slide",
+    "category": "transition",
+    "description": "High-energy 0.35s directional slide transition with whoosh SFX.",
+    "editable_params": {
+      "transition_type": "slideleft",
+      "duration": 0.35,
+      "sfx": "whoosh"
+    },
+    "builtin": true
+  },
+  {
+    "id": "fx_impact_combo",
+    "name": "Impact Camera Shake + Flash + Glitch",
+    "category": "effect",
+    "description": "Synchronized 0.45s camera shake, exposure flash, and chromatic glitch burst.",
+    "editable_params": {
+      "camera_shake": 0.75,
+      "impact_flash": 0.7,
+      "glitch": 0.55,
+      "duration": 0.45
+    },
+    "builtin": true
+  },
+  {
+    "id": "comp_gameplay_clutch",
+    "name": "Gameplay Clutch Narrative Pack",
+    "category": "gameplay_composition",
+    "description": "Full gaming narrative formula: Gaming HDR + Impact Title + Killfeed + Victory Banner + SFX + Neon Captions.",
+    "editable_params": {
+      "color_preset": "gaming_hdr",
+      "subtitle_preset": "gaming_neon",
+      "transition_type": "slideleft",
+      "add_impact_title": true,
+      "add_kill_notification": true,
+      "add_victory_banner": true,
+      "add_sfx": true
+    },
+    "builtin": true
+  }
+]

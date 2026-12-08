@@ -1,0 +1,52 @@
+"""Core domain models, timeline engine, and project persistence."""
+
+from .models import (
+    AnimationSettings,
+    AudioClipSettings,
+    Clip,
+    ColorGrade,
+    CropSettings,
+    ExportProfile,
+    MediaAsset,
+    MotionGraphicSpec,
+    OperationLogEntry,
+    Project,
+    ProjectSettings,
+    SubtitleCue,
+    SubtitleStyle,
+    SubtitleWord,
+    TextOverlaySpec,
+    TimelineMarker,
+    Track,
+    TransformSettings,
+    TransitionSpec,
+    VisualEffect,
+)
+from .project_manager import ProjectManager
+from .timeline_engine import TimelineEngine, TimelineValidationError
+
+__all__ = [
+    "AnimationSettings",
+    "AudioClipSettings",
+    "Clip",
+    "ColorGrade",
+    "CropSettings",
+    "ExportProfile",
+    "MediaAsset",
+    "MotionGraphicSpec",
+    "OperationLogEntry",
+    "Project",
+    "ProjectManager",
+    "ProjectSettings",
+    "SubtitleCue",
+    "SubtitleStyle",
+    "SubtitleWord",
+    "TextOverlaySpec",
+    "TimelineEngine",
+    "TimelineMarker",
+    "TimelineValidationError",
+    "Track",
+    "TransformSettings",
+    "TransitionSpec",
+    "VisualEffect",
+]
